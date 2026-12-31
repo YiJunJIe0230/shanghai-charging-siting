@@ -1,0 +1,1530 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-31T07:36:08Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 2870690600,
+  "lat": 31.0292730,
+  "lon": 121.4355346,
+  "tags": {
+    "amenity": "charging_station"
+  }
+},
+{
+  "type": "node",
+  "id": 3048487060,
+  "lat": 31.2815436,
+  "lon": 121.1629390,
+  "tags": {
+    "amenity": "charging_station",
+    "brand": "Tesla Supercharger",
+    "brand:wikidata": "Q17089620",
+    "capacity": "6",
+    "name": "Tesla Supercharger Jiading",
+    "name:en": "Tesla Supercharger Jiading",
+    "opening_hours": "24/7",
+    "operator": "Tesla",
+    "operator:wikidata": "Q478214",
+    "short_name": "Tesla"
+  }
+},
+{
+  "type": "node",
+  "id": 3070353482,
+  "lat": 31.2426536,
+  "lon": 121.5752143,
+  "tags": {
+    "access": "customers",
+    "amenity": "charging_station",
+    "bicycle": "no",
+    "brand": "Tesla Supercharger",
+    "brand:wikidata": "Q17089620",
+    "brand:wikipedia": "en:Tesla Supercharger",
+    "capacity": "6",
+    "motorcar": "yes",
+    "name": "Tesla Supercharger Jinqiao",
+    "opening_hours": "24/7",
+    "operator": "Tesla, Inc.",
+    "operator:wikidata": "Q478214",
+    "operator:wikipedia": "en:Tesla, Inc.",
+    "short_name": "Tesla"
+  }
+},
+{
+  "type": "node",
+  "id": 3070364986,
+  "lat": 31.0718616,
+  "lon": 121.4204477,
+  "tags": {
+    "access": "customers",
+    "amenity": "charging_station",
+    "bicycle": "no",
+    "brand": "Tesla Supercharger",
+    "brand:wikidata": "Q17089620",
+    "capacity": "2",
+    "motorcar": "yes",
+    "name": "Tesla Supercharger Shanghai Minhang",
+    "opening_hours": "24/7",
+    "operator": "Tesla",
+    "operator:wikidata": "Q478214"
+  }
+},
+{
+  "type": "node",
+  "id": 4332492353,
+  "lat": 31.2296312,
+  "lon": 121.4650558,
+  "tags": {
+    "amenity": "charging_station",
+    "motorcar": "no",
+    "operator": "蓄玖",
+    "scooter": "yes",
+    "website": "https://www.hzxjkj.com"
+  }
+},
+{
+  "type": "node",
+  "id": 4340977585,
+  "lat": 31.2225204,
+  "lon": 121.4480144,
+  "tags": {
+    "addr:street": "巨鹿路",
+    "amenity": "charging_station",
+    "bicycle": "yes",
+    "scooter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 4450432247,
+  "lat": 31.2303814,
+  "lon": 121.4482435,
+  "tags": {
+    "addr:city": "上海",
+    "addr:street": "南阳路",
+    "amenity": "charging_station",
+    "service:bicycle:repair": "yes",
+    "service:bicycle:retail": "no",
+    "shop": "bicycle"
+  }
+},
+{
+  "type": "node",
+  "id": 4922066106,
+  "lat": 31.2744486,
+  "lon": 121.1629021,
+  "tags": {
+    "amenity": "charging_station",
+    "authentication:membership_card": "yes",
+    "bicycle": "no",
+    "motorcar": "yes",
+    "operator": "evCar",
+    "scooter": "no",
+    "truck": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 5031490422,
+  "lat": 31.2312331,
+  "lon": 121.4577575,
+  "tags": {
+    "amenity": "charging_station",
+    "brand": "Tesla Supercharger",
+    "brand:wikidata": "Q17089620",
+    "brand:wikipedia": "en:Tesla Supercharger",
+    "name": "Tesla Supercharger",
+    "name:en": "Tesla Supercharger",
+    "operator": "Tesla",
+    "operator:wikidata": "Q478214",
+    "operator:wikipedia": "en:Tesla, Inc.",
+    "short_name": "Tesla"
+  }
+},
+{
+  "type": "node",
+  "id": 5042026631,
+  "lat": 31.1850553,
+  "lon": 121.5524152,
+  "tags": {
+    "amenity": "charging_station"
+  }
+},
+{
+  "type": "node",
+  "id": 5042026632,
+  "lat": 31.1713217,
+  "lon": 121.3876553,
+  "tags": {
+    "amenity": "charging_station",
+    "operator": "市南供电局"
+  }
+},
+{
+  "type": "node",
+  "id": 5204194241,
+  "lat": 31.0259698,
+  "lon": 121.4245151,
+  "tags": {
+    "amenity": "charging_station"
+  }
+},
+{
+  "type": "node",
+  "id": 5302941948,
+  "lat": 30.8399379,
+  "lon": 121.5146255,
+  "tags": {
+    "amenity": "charging_station"
+  }
+},
+{
+  "type": "node",
+  "id": 5302944796,
+  "lat": 30.8378132,
+  "lon": 121.5189308,
+  "tags": {
+    "amenity": "charging_station",
+    "operator": "Evcard上师大迎宾咯停车点"
+  }
+},
+{
+  "type": "node",
+  "id": 5302948693,
+  "lat": 30.8380356,
+  "lon": 121.5151235,
+  "tags": {
+    "amenity": "charging_station"
+  }
+},
+{
+  "type": "node",
+  "id": 5302948694,
+  "lat": 30.8359191,
+  "lon": 121.5134686,
+  "tags": {
+    "amenity": "charging_station"
+  }
+},
+{
+  "type": "node",
+  "id": 6536533654,
+  "lat": 31.2034383,
+  "lon": 121.3869854,
+  "tags": {
+    "amenity": "charging_station",
+    "charging_station:type": "ebike"
+  }
+},
+{
+  "type": "node",
+  "id": 6586117580,
+  "lat": 31.2168218,
+  "lon": 121.3951333,
+  "tags": {
+    "amenity": "charging_station",
+    "bicycle": "yes",
+    "motorcar": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 6611431336,
+  "lat": 31.2807305,
+  "lon": 121.4473433,
+  "tags": {
+    "amenity": "charging_station",
+    "bicycle": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 7205583591,
+  "lat": 31.2227477,
+  "lon": 121.3637260,
+  "tags": {
+    "amenity": "charging_station",
+    "bicycle": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 8482651000,
+  "lat": 30.8956752,
+  "lon": 121.8858424,
+  "tags": {
+    "amenity": "charging_station",
+    "capacity": "8",
+    "parking": "lane"
+  }
+},
+{
+  "type": "node",
+  "id": 9817677860,
+  "lat": 31.1463768,
+  "lon": 121.7589942,
+  "tags": {
+    "amenity": "charging_station"
+  }
+},
+{
+  "type": "node",
+  "id": 9836366589,
+  "lat": 31.2265158,
+  "lon": 121.4477900,
+  "tags": {
+    "amenity": "charging_station"
+  }
+},
+{
+  "type": "node",
+  "id": 9960481289,
+  "lat": 31.2815992,
+  "lon": 121.1631506,
+  "tags": {
+    "amenity": "charging_station",
+    "brand": "NIO Power",
+    "brand:en": "NIO Power",
+    "brand:wikidata": "Q29921278",
+    "brand:zh": "蔚来换电站",
+    "name": "蔚来换电站",
+    "name:en": "Nio Power",
+    "name:zh": "蔚来换电站",
+    "name:zh-Hans": "蔚来换电站",
+    "name:zh-Hant": "蔚來換電站"
+  }
+},
+{
+  "type": "node",
+  "id": 9960481290,
+  "lat": 31.2866051,
+  "lon": 121.1713761,
+  "tags": {
+    "amenity": "charging_station",
+    "brand": "NIO Power",
+    "brand:en": "NIO Power",
+    "brand:wikidata": "Q29921278",
+    "name": "Nio Power",
+    "name:en": "Nio Power",
+    "name:zh": "蔚来超充站",
+    "name:zh-Hans": "蔚来超充站",
+    "name:zh-Hant": "蔚來超充站"
+  }
+},
+{
+  "type": "node",
+  "id": 10701821823,
+  "lat": 31.2753163,
+  "lon": 121.1871868,
+  "tags": {
+    "amenity": "charging_station",
+    "brand": "小鹏",
+    "brand:en": "Xpeng",
+    "brand:wikidata": "Q63035278",
+    "brand:zh": "小鹏",
+    "name": "小鹏",
+    "name:en": "Xpeng Supercharger",
+    "name:zh": "小鹏超充站"
+  }
+},
+{
+  "type": "node",
+  "id": 10821444729,
+  "lat": 31.3545796,
+  "lon": 121.3375970,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "度普E站",
+    "capacity": "2",
+    "fee": "yes",
+    "operator": "度普（苏州）新能源科技有限公司",
+    "payment:alipay": "yes",
+    "payment:wechat": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 10915572148,
+  "lat": 31.0341596,
+  "lon": 120.8503817,
+  "tags": {
+    "amenity": "charging_station",
+    "brand": "NIO Power",
+    "brand:en": "NIO Power",
+    "brand:wikidata": "Q29921278",
+    "name": "蔚来换电站",
+    "name:en": "NIO Power Swap",
+    "name:zh": "蔚来换电站"
+  }
+},
+{
+  "type": "node",
+  "id": 11143938723,
+  "lat": 30.8464748,
+  "lon": 121.5048661,
+  "tags": {
+    "amenity": "charging_station"
+  }
+},
+{
+  "type": "node",
+  "id": 11143938724,
+  "lat": 30.8462460,
+  "lon": 121.5047155,
+  "tags": {
+    "amenity": "charging_station"
+  }
+},
+{
+  "type": "node",
+  "id": 11143938725,
+  "lat": 30.8465679,
+  "lon": 121.5049650,
+  "tags": {
+    "amenity": "charging_station"
+  }
+},
+{
+  "type": "node",
+  "id": 11143938727,
+  "lat": 30.8463605,
+  "lon": 121.5047842,
+  "tags": {
+    "amenity": "charging_station"
+  }
+},
+{
+  "type": "node",
+  "id": 11144456562,
+  "lat": 30.8466453,
+  "lon": 121.5050634,
+  "tags": {
+    "amenity": "charging_station"
+  }
+},
+{
+  "type": "node",
+  "id": 11166345898,
+  "lat": 31.3545651,
+  "lon": 121.3377686,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "e充站",
+    "operator": "上海依威能源科技有限公司"
+  }
+},
+{
+  "type": "node",
+  "id": 11266492346,
+  "lat": 31.1146012,
+  "lon": 121.5843113,
+  "tags": {
+    "amenity": "charging_station",
+    "brand": "国家电网",
+    "brand:en": "State Grid",
+    "brand:wikidata": "Q209078",
+    "brand:zh": "国家电网",
+    "name": "国家电网",
+    "name:en": "State Grid",
+    "name:zh": "国家电网",
+    "operator": "国家电网有限公司",
+    "operator:en": "State Grid Corporation of China",
+    "operator:wikidata": "Q209078",
+    "operator:zh": "国家电网有限公司"
+  }
+},
+{
+  "type": "node",
+  "id": 11781013598,
+  "lat": 31.3450144,
+  "lon": 121.4281675,
+  "tags": {
+    "amenity": "charging_station",
+    "brand": "Tesla Supercharger",
+    "brand:wikidata": "Q17089620",
+    "name": "Tesla Supercharger",
+    "operator": "Tesla, Inc.",
+    "operator:wikidata": "Q478214",
+    "short_name": "Tesla"
+  }
+},
+{
+  "type": "node",
+  "id": 11818128116,
+  "lat": 31.2049953,
+  "lon": 121.4038246,
+  "tags": {
+    "amenity": "charging_station",
+    "brand": "NIO Power",
+    "brand:en": "NIO Power",
+    "brand:wikidata": "Q29921278",
+    "name": "蔚来换电站",
+    "name:en": "NIO Power Swap",
+    "name:zh": "蔚来换电站"
+  }
+},
+{
+  "type": "node",
+  "id": 11993230526,
+  "lat": 31.2023346,
+  "lon": 121.3048050,
+  "tags": {
+    "amenity": "charging_station",
+    "brand": "特斯拉"
+  }
+},
+{
+  "type": "node",
+  "id": 12336592151,
+  "lat": 30.8325200,
+  "lon": 120.9180870,
+  "tags": {
+    "amenity": "charging_station"
+  }
+},
+{
+  "type": "node",
+  "id": 12342761241,
+  "lat": 31.1316548,
+  "lon": 121.5348307,
+  "tags": {
+    "amenity": "charging_station",
+    "brand": "普天",
+    "operator": "普天"
+  }
+},
+{
+  "type": "node",
+  "id": 12522914357,
+  "lat": 30.8357398,
+  "lon": 120.9395782,
+  "tags": {
+    "amenity": "charging_station",
+    "brand": "超翔",
+    "name": "超翔汽车充电站",
+    "operator": "超翔"
+  }
+},
+{
+  "type": "node",
+  "id": 12679498796,
+  "lat": 30.8548756,
+  "lon": 120.9027162,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "中国石化",
+    "fee": "yes",
+    "operator": "中国石化",
+    "payment:alipay": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 12698811029,
+  "lat": 31.3065606,
+  "lon": 121.4299996,
+  "tags": {
+    "amenity": "charging_station"
+  }
+},
+{
+  "type": "node",
+  "id": 12738524171,
+  "lat": 30.8868485,
+  "lon": 120.9800985,
+  "tags": {
+    "amenity": "charging_station",
+    "brand": "中国石化",
+    "name": "虹桥北充电站",
+    "operator": "中国石化"
+  }
+},
+{
+  "type": "node",
+  "id": 12971284655,
+  "lat": 31.2170178,
+  "lon": 121.4703928,
+  "tags": {
+    "amenity": "charging_station",
+    "brand": "开迈斯",
+    "level": "-3"
+  }
+},
+{
+  "type": "node",
+  "id": 12971318049,
+  "lat": 31.1006272,
+  "lon": 121.5941741,
+  "tags": {
+    "amenity": "charging_station",
+    "brand": "小桔充电",
+    "name": "瑞建路超充站"
+  }
+},
+{
+  "type": "node",
+  "id": 13028508939,
+  "lat": 31.4072882,
+  "lon": 121.2166098,
+  "tags": {
+    "amenity": "charging_station"
+  }
+},
+{
+  "type": "node",
+  "id": 13033645764,
+  "lat": 31.5119028,
+  "lon": 120.8912941,
+  "tags": {
+    "amenity": "charging_station",
+    "brand": "苏州交投"
+  }
+},
+{
+  "type": "node",
+  "id": 13033700874,
+  "lat": 31.2591669,
+  "lon": 121.5084483,
+  "tags": {
+    "amenity": "charging_station",
+    "brand": "小桔充电"
+  }
+},
+{
+  "type": "node",
+  "id": 13033748218,
+  "lat": 31.2749281,
+  "lon": 121.5270652,
+  "tags": {
+    "amenity": "charging_station",
+    "brand": "快卜"
+  }
+},
+{
+  "type": "node",
+  "id": 13033943879,
+  "lat": 31.1704159,
+  "lon": 121.3617052,
+  "tags": {
+    "amenity": "charging_station",
+    "brand": "理想",
+    "brand:en": "Li Auto",
+    "brand:wikidata": "Q98139925",
+    "brand:zh": "理想",
+    "name": "理想超级充电站",
+    "name:en": "Li Auto Supercharger",
+    "name:zh": "理想超级充电站"
+  }
+},
+{
+  "type": "node",
+  "id": 13036939275,
+  "lat": 31.1750283,
+  "lon": 121.7909820,
+  "tags": {
+    "amenity": "charging_station",
+    "brand": "享能充电",
+    "name": "享能充电"
+  }
+},
+{
+  "type": "node",
+  "id": 13037502433,
+  "lat": 31.0645092,
+  "lon": 121.3034279,
+  "tags": {
+    "amenity": "charging_station",
+    "brand": "小桔充电",
+    "name": "小桔充电"
+  }
+},
+{
+  "type": "node",
+  "id": 13037504186,
+  "lat": 31.2948067,
+  "lon": 121.0550106,
+  "tags": {
+    "amenity": "charging_station",
+    "brand": "卫莱电",
+    "name": "卫莱电明月璟辰苑东门充电站"
+  }
+},
+{
+  "type": "node",
+  "id": 13124702831,
+  "lat": 31.0248353,
+  "lon": 121.1511814,
+  "tags": {
+    "amenity": "charging_station",
+    "brand": "中国石油",
+    "name": "中国石油"
+  }
+},
+{
+  "type": "node",
+  "id": 13138531485,
+  "lat": 31.2268390,
+  "lon": 121.5263471,
+  "tags": {
+    "amenity": "charging_station",
+    "operator": "BP",
+    "operator:wikidata": "Q152057"
+  }
+},
+{
+  "type": "node",
+  "id": 13138544223,
+  "lat": 31.2534692,
+  "lon": 121.4494886,
+  "tags": {
+    "amenity": "charging_station",
+    "brand": "NIO Power",
+    "brand:en": "NIO Power",
+    "brand:wikidata": "Q29921278",
+    "name": "蔚来超充站",
+    "name:en": "NIO Power Charger",
+    "name:zh": "蔚来超充站"
+  }
+},
+{
+  "type": "node",
+  "id": 13351442015,
+  "lat": 31.5273398,
+  "lon": 121.8289745,
+  "tags": {
+    "amenity": "charging_station",
+    "brand": "莱电",
+    "name": "莱电"
+  }
+},
+{
+  "type": "node",
+  "id": 13351848009,
+  "lat": 31.3181140,
+  "lon": 120.9329397,
+  "tags": {
+    "amenity": "charging_station",
+    "name": "无锡安充新能源有限公司昆山张浦金百科充电站"
+  }
+},
+{
+  "type": "node",
+  "id": 13351877718,
+  "lat": 31.2258240,
+  "lon": 121.4955190,
+  "tags": {
+    "amenity": "charging_station",
+    "brand": "特来电",
+    "brand:en": "Teld",
+    "brand:wikidata": "Q118487238",
+    "brand:zh": "特来电",
+    "level": "-2",
+    "name": "特来电",
+    "name:en": "Teld",
+    "name:zh": "特来电"
+  }
+},
+{
+  "type": "node",
+  "id": 13387930601,
+  "lat": 31.1984005,
+  "lon": 121.3891385,
+  "tags": {
+    "amenity": "charging_station"
+  }
+},
+{
+  "type": "node",
+  "id": 13434364197,
+  "lat": 31.1317789,
+  "lon": 121.6125809,
+  "tags": {
+    "amenity": "charging_station",
+    "name": "上海充典新能源科技有限公司充电站"
+  }
+},
+{
+  "type": "node",
+  "id": 13434396603,
+  "lat": 31.2736817,
+  "lon": 120.8655722,
+  "tags": {
+    "amenity": "charging_station",
+    "brand": "壳牌",
+    "name": "壳牌",
+    "operator": "Shell",
+    "operator:wikidata": "Q110716465"
+  }
+},
+{
+  "type": "node",
+  "id": 13436983618,
+  "lat": 31.2328434,
+  "lon": 121.4327824,
+  "tags": {
+    "amenity": "charging_station",
+    "level": "-1",
+    "name": "上海源脉诺联新能源科技有限公司"
+  }
+},
+{
+  "type": "node",
+  "id": 13437086509,
+  "lat": 31.2370452,
+  "lon": 121.4702579,
+  "tags": {
+    "amenity": "charging_station",
+    "brand": "b'p",
+    "level": "-3",
+    "name": "b'p",
+    "operator": "BP",
+    "operator:wikidata": "Q152057"
+  }
+},
+{
+  "type": "node",
+  "id": 13437149980,
+  "lat": 31.2911524,
+  "lon": 121.5045155,
+  "tags": {
+    "amenity": "charging_station",
+    "brand": "理想",
+    "brand:en": "Li Auto",
+    "brand:wikidata": "Q98139925",
+    "brand:zh": "理想",
+    "name": "理想",
+    "name:en": "Li Auto Supercharger",
+    "name:zh": "理想超级充电站"
+  }
+},
+{
+  "type": "node",
+  "id": 13437175740,
+  "lat": 31.2014833,
+  "lon": 121.4163888,
+  "tags": {
+    "amenity": "charging_station",
+    "brand": "星星充电",
+    "level": "-1",
+    "name": "星星充电"
+  }
+},
+{
+  "type": "node",
+  "id": 13437175752,
+  "lat": 31.1989129,
+  "lon": 121.4173409,
+  "tags": {
+    "amenity": "charging_station",
+    "name": "上海久滴源新能源科技有限公司充电站"
+  }
+},
+{
+  "type": "node",
+  "id": 13437226576,
+  "lat": 31.6219081,
+  "lon": 121.4218768,
+  "tags": {
+    "amenity": "charging_station",
+    "brand": "安悦充电",
+    "name": "安悦充电"
+  }
+},
+{
+  "type": "node",
+  "id": 13516771991,
+  "lat": 30.8409906,
+  "lon": 120.9195381,
+  "tags": {
+    "amenity": "charging_station"
+  }
+},
+{
+  "type": "node",
+  "id": 13669643070,
+  "lat": 31.1563126,
+  "lon": 121.1804586,
+  "tags": {
+    "amenity": "charging_station",
+    "brand": "电能侠",
+    "name": "电能侠"
+  }
+},
+{
+  "type": "node",
+  "id": 13669702415,
+  "lat": 31.2543583,
+  "lon": 121.0183733,
+  "tags": {
+    "amenity": "charging_station",
+    "name": "琥珀传能（江苏）智能设备制造有限公司充电站"
+  }
+},
+{
+  "type": "node",
+  "id": 13671414777,
+  "lat": 31.2769490,
+  "lon": 121.5350439,
+  "tags": {
+    "amenity": "charging_station",
+    "name": "瞻星新能源（上海）有限公司充电站"
+  }
+},
+{
+  "type": "node",
+  "id": 13671419415,
+  "lat": 31.2515594,
+  "lon": 120.8624732,
+  "tags": {
+    "amenity": "charging_station",
+    "name": "苏州骋电新能源有限公司"
+  }
+},
+{
+  "type": "node",
+  "id": 13691876119,
+  "lat": 31.3801166,
+  "lon": 120.9488857,
+  "tags": {
+    "amenity": "charging_station",
+    "brand": "特来电",
+    "brand:en": "Teld",
+    "brand:wikidata": "Q118487238",
+    "brand:zh": "特来电",
+    "name": "特来电",
+    "name:en": "Teld",
+    "name:zh": "特来电"
+  }
+},
+{
+  "type": "node",
+  "id": 13711260581,
+  "lat": 31.2699993,
+  "lon": 121.2030951,
+  "tags": {
+    "amenity": "charging_station",
+    "brand": "星星充电",
+    "name": "星星充电"
+  }
+},
+{
+  "type": "node",
+  "id": 13711297119,
+  "lat": 31.0315324,
+  "lon": 121.5306281,
+  "tags": {
+    "amenity": "charging_station",
+    "name": "鲸充新能源科技有限公司充电站"
+  }
+},
+{
+  "type": "node",
+  "id": 13715684475,
+  "lat": 31.2214632,
+  "lon": 121.4405453,
+  "tags": {
+    "amenity": "charging_station",
+    "name": "上海蝶尔新能源汽车服务有限公司充电站"
+  }
+},
+{
+  "type": "node",
+  "id": 13715684486,
+  "lat": 31.2233532,
+  "lon": 121.4369457,
+  "tags": {
+    "amenity": "charging_station",
+    "name": "上海为司新能源有限公司充电站"
+  }
+},
+{
+  "type": "node",
+  "id": 13720618356,
+  "lat": 31.2205524,
+  "lon": 121.4659197,
+  "tags": {
+    "amenity": "charging_station",
+    "level": "-1",
+    "name": "众巅（上海）新能源科技有限公司充电站"
+  }
+},
+{
+  "type": "node",
+  "id": 13720809221,
+  "lat": 31.1786092,
+  "lon": 120.8949948,
+  "tags": {
+    "amenity": "charging_station",
+    "name": "昆山市锦溪锦澄综合服务有限公司充电站"
+  }
+},
+{
+  "type": "node",
+  "id": 13721120288,
+  "lat": 31.1802843,
+  "lon": 120.8971220,
+  "tags": {
+    "amenity": "charging_station",
+    "name": "昆山市锦溪锦澄综合服务有限公司充电站"
+  }
+},
+{
+  "type": "node",
+  "id": 13727787334,
+  "lat": 31.1834928,
+  "lon": 120.9041271,
+  "tags": {
+    "amenity": "charging_station",
+    "brand": "石化易电",
+    "name": "石化易电"
+  }
+},
+{
+  "type": "node",
+  "id": 13765678147,
+  "lat": 31.1948064,
+  "lon": 121.4148857,
+  "tags": {
+    "amenity": "charging_station",
+    "name": "上海昆仑绿能新能源开发有限公司充电站"
+  }
+},
+{
+  "type": "node",
+  "id": 13836321798,
+  "lat": 31.3588782,
+  "lon": 121.7655206,
+  "tags": {
+    "amenity": "charging_station"
+  }
+},
+{
+  "type": "node",
+  "id": 13845990610,
+  "lat": 31.1939613,
+  "lon": 121.3061079,
+  "tags": {
+    "amenity": "charging_station",
+    "brand": "特来电",
+    "brand:en": "Teld",
+    "brand:wikidata": "Q118487238",
+    "brand:zh": "特来电",
+    "level": "-2",
+    "name": "特来电",
+    "name:en": "Teld",
+    "name:zh": "特来电"
+  }
+},
+{
+  "type": "node",
+  "id": 14006052100,
+  "lat": 31.3404326,
+  "lon": 121.0117803,
+  "tags": {
+    "amenity": "charging_station",
+    "brand": "石化易电",
+    "name": "石化易电"
+  }
+},
+{
+  "type": "node",
+  "id": 14090981606,
+  "lat": 31.2537591,
+  "lon": 121.3604126,
+  "tags": {
+    "amenity": "charging_station"
+  }
+},
+{
+  "type": "node",
+  "id": 14090981607,
+  "lat": 31.2541737,
+  "lon": 121.3602468,
+  "tags": {
+    "amenity": "charging_station",
+    "brand": "依威能源汽车充电站"
+  }
+},
+{
+  "type": "node",
+  "id": 14090981608,
+  "lat": 31.2538734,
+  "lon": 121.3594019,
+  "tags": {
+    "amenity": "charging_station",
+    "brand": "星星充电汽车充电站"
+  }
+},
+{
+  "type": "node",
+  "id": 14090981727,
+  "lat": 31.2564754,
+  "lon": 121.3584191,
+  "tags": {
+    "amenity": "charging_station",
+    "brand": "理想",
+    "brand:en": "Li Auto",
+    "brand:wikidata": "Q98139925",
+    "brand:zh": "理想",
+    "name": "理想超级充电站",
+    "name:en": "Li Auto Supercharger",
+    "name:zh": "理想超级充电站"
+  }
+},
+{
+  "type": "node",
+  "id": 14090981728,
+  "lat": 31.2566000,
+  "lon": 121.3580195,
+  "tags": {
+    "amenity": "charging_station",
+    "brand": "巧克力换电站",
+    "name": "巧克力换电站"
+  }
+},
+{
+  "type": "node",
+  "id": 14090981729,
+  "lat": 31.2567317,
+  "lon": 121.3582301,
+  "tags": {
+    "amenity": "charging_station",
+    "brand": "小桔充电汽车充电站",
+    "name": "小桔充电汽车充电站"
+  }
+},
+{
+  "type": "node",
+  "id": 14091925104,
+  "lat": 31.2504167,
+  "lon": 121.3369962,
+  "tags": {
+    "amenity": "charging_station",
+    "brand": "特来电",
+    "brand:en": "Teld",
+    "brand:wikidata": "Q118487238",
+    "brand:zh": "特来电",
+    "name": "特来电",
+    "name:en": "Teld",
+    "name:zh": "特来电"
+  }
+},
+{
+  "type": "node",
+  "id": 14091925105,
+  "lat": 31.2506346,
+  "lon": 121.3367603,
+  "tags": {
+    "amenity": "charging_station",
+    "brand": "理想",
+    "brand:en": "Li Auto",
+    "brand:wikidata": "Q98139925",
+    "brand:zh": "理想",
+    "name": "理想超级充电站",
+    "name:en": "Li Auto Supercharger",
+    "name:zh": "理想超级充电站"
+  }
+},
+{
+  "type": "node",
+  "id": 14093579184,
+  "lat": 31.2457705,
+  "lon": 121.3250553,
+  "tags": {
+    "amenity": "charging_station",
+    "brand": "壳牌充电"
+  }
+},
+{
+  "type": "node",
+  "id": 14134032275,
+  "lat": 31.2573415,
+  "lon": 121.3113489,
+  "tags": {
+    "amenity": "charging_station"
+  }
+},
+{
+  "type": "node",
+  "id": 14166197293,
+  "lat": 31.3986533,
+  "lon": 121.4584019,
+  "tags": {
+    "amenity": "charging_station",
+    "brand": "特来电",
+    "brand:en": "Teld",
+    "brand:wikidata": "Q118487238",
+    "brand:zh": "特来电",
+    "name": "特来电",
+    "name:en": "Teld",
+    "name:zh": "特来电"
+  }
+},
+{
+  "type": "node",
+  "id": 14169638002,
+  "lat": 31.0309683,
+  "lon": 121.4149465,
+  "tags": {
+    "amenity": "charging_station"
+  }
+},
+{
+  "type": "node",
+  "id": 14169638302,
+  "lat": 31.0310823,
+  "lon": 121.4154157,
+  "tags": {
+    "amenity": "charging_station"
+  }
+},
+{
+  "type": "node",
+  "id": 14169638402,
+  "lat": 31.0309923,
+  "lon": 121.4150372,
+  "tags": {
+    "amenity": "charging_station"
+  }
+},
+{
+  "type": "node",
+  "id": 14169638502,
+  "lat": 31.0310680,
+  "lon": 121.4153564,
+  "tags": {
+    "amenity": "charging_station"
+  }
+},
+{
+  "type": "node",
+  "id": 14169638601,
+  "lat": 31.0309866,
+  "lon": 121.4149965,
+  "tags": {
+    "amenity": "charging_station"
+  }
+},
+{
+  "type": "way",
+  "id": 1002372286,
+  "center": {
+    "lat": 31.0948550,
+    "lon": 121.3233279
+  },
+  "tags": {
+    "amenity": "charging_station"
+  }
+},
+{
+  "type": "way",
+  "id": 1163570990,
+  "center": {
+    "lat": 31.3536490,
+    "lon": 121.3371839
+  },
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "e充站",
+    "capacity": "5",
+    "charge": "1.641 CNY",
+    "fee": "yes",
+    "operator": "上海依威能源科技有限公司",
+    "payment:alipay": "yes",
+    "payment:wechat": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1233777210,
+  "center": {
+    "lat": 31.1756102,
+    "lon": 121.5598113
+  },
+  "tags": {
+    "amenity": "charging_station",
+    "brand": "星星汽车充电站"
+  }
+},
+{
+  "type": "way",
+  "id": 1293555567,
+  "center": {
+    "lat": 31.2329099,
+    "lon": 121.2728008
+  },
+  "tags": {
+    "amenity": "charging_station"
+  }
+},
+{
+  "type": "way",
+  "id": 1314780226,
+  "center": {
+    "lat": 31.1490113,
+    "lon": 121.4974426
+  },
+  "tags": {
+    "access": "permissive",
+    "amenity": "charging_station",
+    "capacity": "12",
+    "charge": "1 RMB",
+    "covered": "yes",
+    "fee": "yes",
+    "mofa": "yes",
+    "moped": "yes",
+    "motorcar": "no",
+    "payment:alipay": "yes",
+    "payment:wechat": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1314780263,
+  "center": {
+    "lat": 31.1484935,
+    "lon": 121.4955966
+  },
+  "tags": {
+    "access": "permissive",
+    "amenity": "charging_station",
+    "capacity": "12",
+    "charge": "1 RMB",
+    "covered": "yes",
+    "fee": "yes",
+    "mofa": "yes",
+    "moped": "yes",
+    "motorcar": "no",
+    "payment:alipay": "yes",
+    "payment:wechat": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1327831192,
+  "center": {
+    "lat": 31.0371866,
+    "lon": 121.4316252
+  },
+  "tags": {
+    "amenity": "charging_station"
+  }
+},
+{
+  "type": "way",
+  "id": 1338594027,
+  "center": {
+    "lat": 30.8911306,
+    "lon": 121.3095557
+  },
+  "tags": {
+    "amenity": "charging_station"
+  }
+},
+{
+  "type": "way",
+  "id": 1349916723,
+  "center": {
+    "lat": 31.3683578,
+    "lon": 121.4043679
+  },
+  "tags": {
+    "amenity": "charging_station",
+    "brand": "莱电"
+  }
+},
+{
+  "type": "way",
+  "id": 1350276579,
+  "center": {
+    "lat": 31.3614050,
+    "lon": 121.3974120
+  },
+  "tags": {
+    "amenity": "charging_station",
+    "brand": "小鹏",
+    "brand:en": "Xpeng",
+    "brand:wikidata": "Q63035278",
+    "brand:zh": "小鹏",
+    "name": "小鹏超充站",
+    "name:en": "Xpeng Supercharger",
+    "name:zh": "小鹏超充站"
+  }
+},
+{
+  "type": "way",
+  "id": 1350353173,
+  "center": {
+    "lat": 30.8823169,
+    "lon": 120.9952771
+  },
+  "tags": {
+    "amenity": "charging_station",
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1350353174,
+  "center": {
+    "lat": 30.8825524,
+    "lon": 120.9953842
+  },
+  "tags": {
+    "amenity": "charging_station",
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1350642534,
+  "center": {
+    "lat": 30.8233281,
+    "lon": 120.8901512
+  },
+  "tags": {
+    "amenity": "charging_station",
+    "brand": "中国石化",
+    "building": "yes",
+    "operator": "中国石化"
+  }
+},
+{
+  "type": "way",
+  "id": 1366012681,
+  "center": {
+    "lat": 31.2797175,
+    "lon": 121.4276777
+  },
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "fee": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1371165298,
+  "center": {
+    "lat": 31.3064378,
+    "lon": 121.4302421
+  },
+  "tags": {
+    "amenity": "charging_station"
+  }
+},
+{
+  "type": "way",
+  "id": 1420335985,
+  "center": {
+    "lat": 30.8114308,
+    "lon": 120.9777739
+  },
+  "tags": {
+    "amenity": "charging_station",
+    "brand": "特来电",
+    "brand:en": "Teld",
+    "brand:wikidata": "Q118487238",
+    "brand:zh": "特来电",
+    "name": "特来电",
+    "name:en": "Teld",
+    "name:zh": "特来电"
+  }
+},
+{
+  "type": "way",
+  "id": 1442052493,
+  "center": {
+    "lat": 31.1028832,
+    "lon": 121.3769264
+  },
+  "tags": {
+    "access": "private",
+    "amenity": "charging_station",
+    "building": "roof",
+    "electricity": "solar"
+  }
+},
+{
+  "type": "way",
+  "id": 1442052494,
+  "center": {
+    "lat": 31.1025761,
+    "lon": 121.3771674
+  },
+  "tags": {
+    "access": "private",
+    "amenity": "charging_station",
+    "building": "roof",
+    "electricity": "solar"
+  }
+},
+{
+  "type": "way",
+  "id": 1442052495,
+  "center": {
+    "lat": 31.1022467,
+    "lon": 121.3773859
+  },
+  "tags": {
+    "access": "private",
+    "amenity": "charging_station",
+    "building": "roof",
+    "electricity": "solar"
+  }
+},
+{
+  "type": "way",
+  "id": 1442052496,
+  "center": {
+    "lat": 31.1019066,
+    "lon": 121.3758996
+  },
+  "tags": {
+    "access": "private",
+    "amenity": "charging_station",
+    "building": "roof",
+    "electricity": "solar"
+  }
+},
+{
+  "type": "way",
+  "id": 1442052497,
+  "center": {
+    "lat": 31.1022290,
+    "lon": 121.3756711
+  },
+  "tags": {
+    "access": "private",
+    "amenity": "charging_station",
+    "building": "roof",
+    "electricity": "solar"
+  }
+},
+{
+  "type": "way",
+  "id": 1473762819,
+  "center": {
+    "lat": 30.8050474,
+    "lon": 120.9643365
+  },
+  "tags": {
+    "amenity": "charging_station",
+    "brand": "蔚来",
+    "name": "蔚景云汽车充电站",
+    "operator": "蔚来"
+  }
+}
+
+  ]
+}

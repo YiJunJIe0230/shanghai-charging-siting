@@ -1,0 +1,1 @@
+.kpi-row.four[data-v-a8f3111a]{grid-template-columns:repeat(4,minmax(0,1fr))}.two-uneven[data-v-a8f3111a]{grid-template-columns:minmax(0,1.4fr) minmax(0,1fr)}.two[data-v-a8f3111a]{grid-template-columns:repeat(2,minmax(0,1fr))}@media (max-width: 1360px){.two-uneven[data-v-a8f3111a],.two[data-v-a8f3111a]{grid-template-columns:1fr}}

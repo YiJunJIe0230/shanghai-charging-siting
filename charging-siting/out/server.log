@@ -1,0 +1,26 @@
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.1.2)
+
+2026-12-31T16:46:08.213+08:00  INFO 30384 --- [charging-server] [           main] c.c.server.ChargingServerApplication     : Starting ChargingServerApplication v1.0.0 using Java 25.0.2 with PID 30384 (D:\bigdata\charging\server\target\charging-server-1.0.0.jar started by Administrator in D:\bigdata\charging\server)
+2026-12-31T16:46:08.215+08:00  INFO 30384 --- [charging-server] [           main] c.c.server.ChargingServerApplication     : No active profile set, falling back to 1 default profile: "default"
+2026-12-31T16:46:09.227+08:00  INFO 30384 --- [charging-server] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-12-31T16:46:09.240+08:00  INFO 30384 --- [charging-server] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-31T16:46:09.240+08:00  INFO 30384 --- [charging-server] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-31T16:46:09.270+08:00  INFO 30384 --- [charging-server] [           main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1002 ms
+2026-12-31T16:46:09.620+08:00  INFO 30384 --- [charging-server] [           main] o.s.b.w.a.WelcomePageHandlerMapping      : Adding welcome page: class path resource [static/index.html]
+2026-12-31T16:46:09.794+08:00  INFO 30384 --- [charging-server] [           main] b.m.s.MybatisPlusApplicationContextAware : Register ApplicationContext instances org.springframework.boot.web.server.servlet.context.AnnotationConfigServletWebServerApplicationContext@2a898881
+2026-12-31T16:46:09.896+08:00  INFO 30384 --- [charging-server] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-12-31T16:46:09.902+08:00  INFO 30384 --- [charging-server] [           main] c.c.server.ChargingServerApplication     : Started ChargingServerApplication in 2.108 seconds (process running for 2.517)
+2026-12-31T16:46:11.220+08:00  INFO 30384 --- [charging-server] [nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-31T16:46:11.220+08:00  INFO 30384 --- [charging-server] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-31T16:46:11.221+08:00  INFO 30384 --- [charging-server] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2026-12-31T16:46:11.403+08:00  INFO 30384 --- [charging-server] [nio-8080-exec-7] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-31T16:46:11.544+08:00  INFO 30384 --- [charging-server] [nio-8080-exec-7] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@5203461e
+2026-12-31T16:46:11.545+08:00  INFO 30384 --- [charging-server] [nio-8080-exec-7] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
